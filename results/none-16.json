@@ -1,0 +1,15 @@
+{
+ "method": "none",
+ "bits": 16,
+ "error": 0,
+ "same_next_word": 100.0,
+ "kl": 0.0,
+ "perplexity": 19.47,
+ "shrunk_numbers": 0,
+ "seconds": 0.0,
+ "answers": {
+  "What is the capital of France? Answer in one sentence.": "The capital of France is Paris.",
+  "Explain in two sentences why the sky is blue.": "The sky appears blue because it reflects sunlight and scatters other colors of light, particularly red, orange, yellow, green, and blue. These colors are scattered more than white or black, creating the illusion of a uniform color for the entire spectrum of visible light.",
+  "Emma has 3 apples and buys 2 more. How many apples does she have?": "Emma initially has 3 apples. She then buys 2 more apples. To find out how many apples she has in total, we add the number of apples she originally had to the number of apples she bought:\n\n\\[ 3 + 2 = 5 \\]\n\nSo, Emma now has 5 apples."
+ }
+}

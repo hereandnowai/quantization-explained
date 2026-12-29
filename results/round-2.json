@@ -1,0 +1,15 @@
+{
+ "method": "round",
+ "bits": 2,
+ "error": 0.1278,
+ "same_next_word": 9.1,
+ "kl": 5.0002,
+ "perplexity": 2999.73,
+ "shrunk_numbers": 357826560,
+ "seconds": 41.4,
+ "answers": {
+  "What is the capital of France? Answer in one sentence.": ":\"             :\n                 \"       (                               ",
+  "Explain in two sentences why the sky is blue.": ":\"                \"            (         (                   (\"- ocket 2nceptionygygyg's",
+  "Emma has 3 apples and buys 2 more. How many apples does she have?": ":\"               (                               \"  o                     "
+ }
+}

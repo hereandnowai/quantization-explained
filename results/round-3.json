@@ -1,0 +1,15 @@
+{
+ "method": "round",
+ "bits": 3,
+ "error": 0.0393,
+ "same_next_word": 50.3,
+ "kl": 0.8015,
+ "perplexity": 43.02,
+ "shrunk_numbers": 357826560,
+ "seconds": 40.5,
+ "answers": {
+  "What is the capital of France? Answer in one sentence.": "The capital of France is Paris.",
+  "Explain in two sentences why the sky is blue.": "The sky has its own color, but not all colors have their own hue. The sun's rays heat up water molecules and turn them into hydroxylamine molecules. As a result, the water molecules condense rapidly, resulting in a decrease of temperature and increase of pressure. When the water molecules condense rapidly, they become increasingly saturated, and",
+  "Emma has 3 apples and buys 2 more. How many apples does she have?": "She has two apples."
+ }
+}

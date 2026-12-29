@@ -1,0 +1,15 @@
+{
+ "method": "trellis",
+ "bits": 2,
+ "error": 0.0901,
+ "same_next_word": 10.4,
+ "kl": 5.2678,
+ "perplexity": 3955.32,
+ "shrunk_numbers": 357826560,
+ "seconds": 382.2,
+ "answers": {
+  "What is the capital of France? Answer in one sentence.": "\u3002 9 + 1 N. Biescheme . v. ..issers . ..' '...'iphers' - few n. 1 many to be on first b . 2 two . 2 . 2 , 2 , 2, 2, ' 2' -- ' 2' -- ' -- ' --",
+  "Explain in two sentences why the sky is blue.": "\u3002 ( ) \ufffddoubleValue \u5b57\u53e5 \u8bd1bies(\u888b\u4e2d\u888b\uff0c\u6211\u888b\uff09\u4e2d\u7bb1\uff08\u6df1\u2019\u8bd1\u8bd1\u4e3a\u2019 \u2019 \u5b57\u672c\uff0c\u8bd1 \uff08\u2026\u2026\uff09 \u4e3a\u4ec0\u4e48 \uff0c \u5929 \uff08 \uff09 \uff1f \uff0c \u2019  \u2019 \uff08 \u2019 \u662f \u2019 \u7684 \u51c1 \uff08 \uff09 \uff09 \uff09 \uff09 \uff09  \ufffd",
+  "Emma has 3 apples and buys 2 more. How many apples does she have?": ". (50) +\u8868\u60c5\u4e0d +\u540e\uff0c + \u9751 \uff0c\u4e8c +1 +5 () + 2 () + 2 + 4 + 2 + 2 + 2 + 2 -- 2 -- 2 -- 1 - 2 - 2 - 1 , 2 + 2 - "
+ }
+}
